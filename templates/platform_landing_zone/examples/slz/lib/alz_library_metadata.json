@@ -6,7 +6,7 @@
   "dependencies": [
     {
       "path": "platform/slz",
-      "ref": "2026.11.0"
+      "ref": "2026.12.0"
     }
   ]
 }
